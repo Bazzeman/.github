@@ -56,7 +56,7 @@
 </h2>
 
 <p>
-    Are you a SiNTLUCAS software development student? Make sure to check out the <a href="#"><strong>Members-Only Organization README</strong></a> for additional resources.
+    Are you a SiNTLUCAS software development student? Make sure to check out the <a href="https://github.com/Sint-Lucas/.github-private/tree/main/profile/README.md"><strong>Members-Only Organization README</strong></a> for additional resources.
 </p>
 <p>
     The members-only section is intended as a shared knowledge hub for students, containing useful guides, tools, development resources and links. Students can also contribute their own resources, share discoveries and take part in discussions with fellow developers.
