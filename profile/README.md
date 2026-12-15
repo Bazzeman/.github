@@ -47,17 +47,3 @@
 <p>
     This organization brings together software development projects and initiatives connected to SiNTLUCAS. It provides a shared environment where students and teachers can work on projects, exchange knowledge, and explore new technologies.
 </p>
-<p>
-    From individual experiments to collaborative projects, this is a place to build, learn, and share.
-</p>
-
-<h2>
-    🎓 For Students
-</h2>
-
-<p>
-    Are you a SiNTLUCAS software development student? Make sure to check out the <a href="https://github.com/Sint-Lucas/.github-private/tree/main/profile/README.md"><strong>Members-Only Organization README</strong></a> for additional resources.
-</p>
-<p>
-    The members-only section is intended as a shared knowledge hub for students, containing useful guides, tools, development resources and links. Students can also contribute their own resources, share discoveries and take part in discussions with fellow developers.
-</p>
